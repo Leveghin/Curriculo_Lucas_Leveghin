@@ -1,0 +1,133 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+:root {
+  --primary: #2563eb;
+  --secondary: #0f172a;
+  --bg: #f1f5f9;
+  --card: #ffffff;
+  --text: #1e293b;
+  --muted: #64748b;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.7;
+}
+
+/* HEADER */
+header {
+  background: linear-gradient(135deg, #0f172a, #1e3a8a);
+  color: #fff;
+  padding: 70px 20px;
+  text-align: center;
+}
+
+header h1 {
+  font-size: 2.6rem;
+  font-weight: 700;
+}
+
+header p {
+  margin-top: 10px;
+  font-size: 1.1rem;
+  color: #c7d2fe;
+}
+
+.contato {
+  margin-top: 25px;
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+  font-size: 0.95rem;
+  opacity: 0.95;
+}
+
+/* SECTIONS */
+section {
+  background: var(--card);
+  margin: 35px auto;
+  padding: 35px;
+  max-width: 950px;
+  border-radius: 14px;
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+  position: relative;
+}
+
+section::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 6px;
+  height: 100%;
+  background: linear-gradient(180deg, var(--primary), #60a5fa);
+  border-radius: 14px 0 0 14px;
+}
+
+section h2 {
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+  padding-left: 15px;
+  color: var(--secondary);
+}
+
+/* EXPERIÊNCIA */
+.job {
+  margin-bottom: 25px;
+}
+
+.job h3 {
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.job span {
+  display: inline-block;
+  margin-bottom: 10px;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+ul {
+  padding-left: 20px;
+}
+
+ul li {
+  margin-bottom: 8px;
+}
+
+/* SKILLS */
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.skills span {
+  background: linear-gradient(135deg, #2563eb, #1d4ed8);
+  color: #fff;
+  padding: 8px 14px;
+  border-radius: 25px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  box-shadow: 0 5px 15px rgba(37, 99, 235, 0.35);
+}
+
+/* FOOTER */
+footer {
+  margin-top: 60px;
+  text-align: center;
+  padding: 25px;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
